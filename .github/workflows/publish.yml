@@ -30,7 +30,7 @@ jobs:
 
       - name: Pack
         run: >
-          dotnet pack src/White.Functional/White.Functional.csproj
+          dotnet pack src/white.Functional/white.Functional.csproj
           --configuration Release
           --no-restore
           -p:PackageVersion=${{ steps.version.outputs.value }}
